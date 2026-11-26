@@ -150,7 +150,10 @@
             actions.appendChild(projectLink(project, { label: "See the project", url: project.path }, "trail-button pinned-primary"));
           }
           links.forEach((item, index) => {
-            actions.appendChild(projectLink(project, item, !ownPage && index === 0 ? "trail-button pinned-primary" : "badge"));
+            const primary = !ownPage && index === 0;
+            const link = projectLink(project, item, primary ? "trail-button pinned-primary" : "pinned-out");
+            if (!primary && isExternal(item.url)) link.insertAdjacentHTML("beforeend", '<span aria-hidden="true">↗</span>');
+            actions.appendChild(link);
           });
 
           card.append(top, title, summary, actions);
