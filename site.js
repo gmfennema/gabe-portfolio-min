@@ -141,8 +141,16 @@
 
           const actions = document.createElement("div");
           actions.className = "pinned-actions";
-          (project.links || []).forEach((item, index) => {
-            actions.appendChild(projectLink(project, item, index === 0 ? "trail-button pinned-primary" : "badge"));
+          // The project's own page comes first; links off the site (Etsy, an
+          // app, a store) follow as secondary badges. A project with no page
+          // here keeps its first link as the primary.
+          const ownPage = !isExternal(project.path);
+          const links = (project.links || []).filter((item) => !ownPage || item.url !== project.path);
+          if (ownPage) {
+            actions.appendChild(projectLink(project, { label: "See the project", url: project.path }, "trail-button pinned-primary"));
+          }
+          links.forEach((item, index) => {
+            actions.appendChild(projectLink(project, item, !ownPage && index === 0 ? "trail-button pinned-primary" : "badge"));
           });
 
           card.append(top, title, summary, actions);
