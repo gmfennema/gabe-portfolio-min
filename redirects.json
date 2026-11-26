@@ -8,5 +8,8 @@
   "recommendations": "field-notes.html",
   "/recommendations": "field-notes.html",
   "/projects/habit-tracking.html": "/projects/personal-stats.html",
-  "/projects/relationship-eval.html": "/projects/dynamics-report.html"
+  "/projects/relationship-eval.html": "/projects/dynamics-report.html",
+  "kept": "projects/kept.html",
+  "/kept": "projects/kept.html",
+  "/projects/momento.html": "/projects/kept.html"
 }

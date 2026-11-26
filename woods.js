@@ -1052,7 +1052,7 @@ async function start() {
   const PHOTOS = [['glacier', 'Glacier National Park, Montana'], ['glacier_2', 'Glacier National Park, Montana'], ['grand_tetons', 'Grand Teton National Park, Wyoming'],
     ['colchuck', 'Colchuck Lake, Washington'], ['post_falls_idaho', 'Post Falls, Idaho'], ['yeallowstone_1', 'Yellowstone National Park'], ['yellowstone_2', 'Yellowstone National Park'],
     ['Sedona_az_1', 'Sedona, Arizona'], ['sedona_az_2', 'Sedona, Arizona'], ['netherlands', 'Netherlands countryside'], ['rotterdam', 'Rotterdam, Netherlands']];
-  const SKETCHES = [[/gain train/i, 'train'], [/momento/i, 'momento'], [/firevin/i, 'firevin'], [/dynamics/i, 'dynamics'], [/investments/i, 'coffee'], [/magic circles/i, 'circles'], [/episodic/i, 'mountain']];
+  const SKETCHES = [[/gain train/i, 'train'], [/momento|kept/i, 'momento'], [/firevin/i, 'firevin'], [/dynamics/i, 'dynamics'], [/investments/i, 'coffee'], [/magic circles/i, 'circles'], [/episodic/i, 'mountain']];
   const sketchFor = (title, fallback) => `assets/sketch-${(SKETCHES.find(([pattern]) => pattern.test(title)) || [0, fallback])[1]}.svg`;
   const PANEL = {w: 1.04, h: .68, tilt: -.42, top: 1.02};
   const waysides = W.WAYSIDES.map((spot, i) => {

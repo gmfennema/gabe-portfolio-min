@@ -15,17 +15,17 @@
     ]
   },
   {
-    "title": "Momento",
+    "title": "Kept",
     "kind": "Metal card + web app",
     "status": "active",
     "date": "2026-08-20",
-    "path": "projects/momento.html",
+    "path": "projects/kept.html",
     "featured": false,
-    "summary": "A few seconds of sound laser-engraved into a metal card. Scan it and the audio is rebuilt from the card itself, not fetched from a server.",
+    "summary": "A metal wallet card with a real recording engraved into it: a voice, a saved voicemail, a baby’s heartbeat. Scan it and the sound is rebuilt from the card itself. Now on Etsy.",
     "links": [
       {
-        "label": "Email to order",
-        "url": "mailto:gmfennema@gmail.com?subject=Momento%20card"
+        "label": "Shop on Etsy",
+        "url": "https://engravingsbygabe.etsy.com"
       }
     ]
   },
