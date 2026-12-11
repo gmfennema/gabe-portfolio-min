@@ -20,6 +20,14 @@
   <meta name="twitter:image" content="https://gabefen.com/assets/og-woods.jpg" />
   <link rel="stylesheet" href="site.css?v=f19a8f3f" />
   <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <style>
+    .home-hero .hero-copy::before {
+      background: radial-gradient(ellipse 48% 49% at center, #fbf7efd9, transparent);
+    }
+    .home-hero > .home-landscape { height: auto; aspect-ratio: 2400 / 865; }
+    @media (max-width: 960px) { .home-hero > .home-landscape { height: 255px; } }
+    @media (max-width: 720px) { .home-hero > .home-landscape { height: 211px; } }
+  </style>
 </head>
 
 <body>
@@ -39,8 +47,8 @@
 
     <main>
       <section class="home-hero">
-        <img class="home-landscape" src="assets/site-landscape.svg?v=3"
-          alt="Hand-drawn mountains, an evergreen treeline, and a meadow trail" width="2400" height="720"/>
+        <img class="home-landscape" src="assets/home-cascades.svg"
+          alt="Hand-drawn Cascades above a forest lake" width="2400" height="865"/>
         <div class="hero-copy">
           <h1 class="display">Hi, I’m Gabe.</h1>
           <div class="hand-rule" aria-hidden="true"></div>

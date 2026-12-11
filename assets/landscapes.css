@@ -1,0 +1,16 @@
+/* Keep the right-hand focal point and leave the sky behind the introduction. */
+.page-masthead { --band: clamp(230px, 30vw, 354px); }
+.page-masthead::after { background-position: right bottom; }
+.page-masthead .page-intro { max-width: 53%; }
+@media (max-width: 960px) {
+  .page-masthead { padding-bottom: calc(var(--band) * .8); }
+  .page-masthead .page-intro { max-width: 74%; }
+}
+@media (max-width: 720px) {
+  .page-masthead { --band: min(50vw, 216px); padding-bottom: var(--band); }
+  .page-masthead .page-intro { max-width: none; }
+}
+.page-masthead .page-intro { text-wrap: balance; }
+@media (max-width: 420px) {
+  .masthead-photography .page-title { font-size: 14vw; }
+}
