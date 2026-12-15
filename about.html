@@ -4,9 +4,9 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
   <title>About · Gabe Fennema</title>
-  <meta name="description" content="About Gabe Fennema, a marketing data engineer who builds clear systems, useful tools, and calm dashboards."/>
+  <meta name="description" content="Meet Gabe Fennema, a marketing data engineer in Arizona who connects event tracking, data warehouses, dashboards, and automation."/>
   <meta property="og:title" content="About · Gabe Fennema"/>
-  <meta property="og:description" content="About Gabe Fennema, a marketing data engineer who builds clear systems, useful tools, and calm dashboards."/>
+  <meta property="og:description" content="Meet Gabe Fennema, a marketing data engineer in Arizona who connects event tracking, data warehouses, dashboards, and automation."/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://gabefen.com/about.html"/>
   <meta property="og:site_name" content="Gabe Fennema"/>
@@ -17,6 +17,7 @@
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:image" content="https://gabefen.com/assets/og-woods.jpg"/>
   <link rel="stylesheet" href="site.css?v=f19a8f3f"/>
+  <link rel="stylesheet" href="assets/about.css"/>
   <link rel="icon" href="assets/favicon.png" type="image/png"/>
 </head>
 <body>
@@ -34,24 +35,256 @@
       </a>
     </header>
 
-    <main>
-      <section class="about-hero">
-        <div class="about-portrait-wrap">
-          <img src="assets/portrait.jpg" alt="Gabe Fennema in front of a mountain landscape" class="about-portrait" width="1707" height="2560"/>
-        </div>
-        <div class="text">
-          <span class="eyebrow">The person behind the work</span>
-          <h1 class="display">About Gabe</h1>
+    <main class="bio">
+      <section class="hello">
+        <div>
+          <span class="eyebrow">Marketing data engineer · Arizona</span>
+          <h1 class="display">Gabe Fennema</h1>
           <div class="hand-rule" aria-hidden="true"></div>
-          <p>I’m a marketing data engineer. I build tidy SQL models, lean pipelines, and calm dashboards that help teams make better decisions.</p>
-          <p>I’m drawn to useful systems, thoughtful tools, good coffee, strong families, and work that leaves things clearer than I found them. This site is where I keep the things I’ve built, the ideas I’m working through, and photographs I want to remember.</p>
+          <p>Think of me as the handyman for your marketing data.</p>
+          <p>Your website recorded a signup, but sales never got the lead. I find the broken connection and fix it.</p>
+          <p>I connect the tools you already use so your team gets the right data when they need it.</p>
         </div>
+        <figure class="print">
+          <img src="assets/portrait.jpg" alt="Gabe Fennema smiling in front of the mountains" width="1707" height="2560"/>
+        </figure>
       </section>
 
-      <section class="logos">
-        <h3>Companies I’ve worked with</h3>
-        <div class="logos-scroller" role="region" tabindex="0" aria-label="Companies Gabe has worked with">
-          <div class="logos-track">
+      <section class="pipeline" aria-labelledby="flow-title">
+        <span class="eyebrow">How I work</span>
+        <h2 id="flow-title">Which campaigns bring in customers?</h2>
+        <p class="intro">I connect clicks, signups, and sales so you can see which campaigns are worth running again.</p>
+        <div class="diagram">
+          <div class="flow-controls">
+            <span>Pick a step to explore.</span>
+            <button id="motion" hidden>Pause motion</button>
+          </div>
+          <div id="flow">
+            <svg id="routes" aria-hidden="true"></svg>
+            <div class="stage sources">
+              <button data-step="web" aria-pressed="true">
+                <svg viewBox="0 0 64 52"><rect x="4" y="4" width="54" height="40" rx="4"/><path d="M5 14h52M11 9h1m5 0h1m5 0h1M12 22h17m-17 6h12"/><path class="accent" d="M33 22l20 12-9 2 6 11-6 2-6-11-6 6Z"/></svg>
+                Website
+              </button>
+              <button data-step="tracking" aria-pressed="false">
+                <svg viewBox="0 0 64 52"><circle cx="31" cy="26" r="21"/><circle cx="31" cy="26" r="12"/><circle class="accent" cx="31" cy="26" r="5"/><path d="M31 26L52 5m-8 8V5m0 8h9"/></svg>
+                Tracking
+              </button>
+              <button data-step="email" aria-pressed="false">
+                <svg viewBox="0 0 64 52"><rect x="5" y="9" width="54" height="35" rx="3"/><path d="M6 42l19-16m33 16L39 26"/><path class="accent" d="M6 10l26 21 26-21Z"/></svg>
+                Email
+              </button>
+              <button data-step="crm" aria-pressed="false">
+                <svg viewBox="0 0 64 52"><rect x="6" y="6" width="52" height="40" rx="3"/><circle class="accent" cx="22" cy="20" r="6"/><path d="M12 37q10-18 20 0Zm25-20h14m-14 8h12m-12 8h8"/></svg>
+                CRM
+              </button>
+            </div>
+            <div class="stage middle">
+              <button data-step="connect" aria-pressed="false">
+                <svg viewBox="0 0 72 64"><path d="M2 12h10q7 0 7 8v24q0 8-7 8H2M19 32h12m26 0h13"/><path class="accent" d="M29 18h11v28H29zM48 18h10v28H48z"/><path d="M40 25h8m-8 14h8"/></svg>
+                Connect
+              </button>
+            </div>
+            <div class="stage middle">
+              <button data-step="store" aria-pressed="false">
+                <svg viewBox="0 0 72 64"><path d="M7 12v40c0 13 58 13 58 0V12"/><ellipse class="accent" cx="36" cy="12" rx="29" ry="9"/><path d="M7 25c0 13 58 13 58 0M7 39c0 13 58 13 58 0M16 24l2 1m-2 13 2 1m-2 12 2 1"/></svg>
+                Store
+              </button>
+            </div>
+            <div class="stage middle">
+              <button data-step="sql" aria-pressed="false">
+                <svg viewBox="0 0 72 64"><rect x="4" y="5" width="57" height="46" rx="4"/><path d="M5 16h55M13 24l7 6-7 6m11 0h8"/><circle class="accent" cx="48" cy="39" r="13"/><path d="M58 49l11 12M42 38l4 4 8-8"/></svg>
+                Prepare
+              </button>
+            </div>
+            <div class="stage outputs">
+              <button data-step="chart" aria-pressed="false">
+                <svg viewBox="0 0 64 52"><rect x="4" y="4" width="56" height="38" rx="3"/><path class="accent" d="M12 35V24h8v11Zm15 0V17h8v18Zm15 0V10h8v25Z"/><path d="M32 42v7m-12 0h24"/></svg>
+                Dashboard
+              </button>
+              <button data-step="notify" aria-pressed="false">
+                <svg viewBox="0 0 64 52"><path d="M12 38q7-5 7-17a13 13 0 0 1 26 0q0 12 7 17ZM31 7V3M12 10l-5 9m45-9 5 9"/><path class="accent" d="M26 39a6 7 0 0 0 12 0Z"/></svg>
+                <span class="long-label">Notification</span><span class="short-label">Alerts</span>
+              </button>
+              <button data-step="auto" aria-pressed="false">
+                <svg viewBox="0 0 64 52"><path d="M10 24A22 22 0 0 1 49 12m0-9v10H39M54 28a22 22 0 0 1-39 12m0 9V39h10"/><path class="accent" d="M36 8L21 28h10l-3 16 15-22H33Z"/></svg>
+                Automation
+              </button>
+            </div>
+          </div>
+          <div id="explain" aria-live="polite" aria-atomic="true">
+            <h3>Capture the signup</h3>
+            <p>I make sure the form saves the signup and passes along the campaign that brought the visitor to your site.</p>
+            <ul id="platforms" aria-label="Platforms I use for this step"></ul>
+          </div>
+        </div>
+      </section>
+      <section class="tools">
+        <h2>My toolbox</h2>
+        <details class="tool-section" open>
+          <summary>Websites & marketing</summary>
+          <div class="tool-groups">
+          <div class="tool-group" data-tools="web">
+            <h3>Websites and forms</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="wordpress.svg">WordPress</span>
+              <span class="badge" data-icon="squarespace.svg">Squarespace</span>
+              <span class="badge" data-icon="wix.png">Wix</span>
+              <span class="badge" data-icon="code.svg">Custom sites</span>
+              <span class="badge" data-icon="webconnex.png">Webconnex</span>
+            </div>
+          </div>
+          <div class="tool-group" data-tools="tracking">
+            <h3>Event tracking</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="ga4.svg">GA4</span>
+              <span class="badge" data-icon="javascript.svg">JavaScript</span>
+              <span class="badge" data-icon="code.svg">Custom tracking scripts</span>
+            </div>
+          </div>
+          <div class="tool-group" data-tools="email">
+            <h3>Email marketing</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="klaviyo.png">Klaviyo</span>
+              <span class="badge" data-icon="customerio.svg">Customer.io</span>
+              <span class="badge" data-icon="mailchimp.svg">Mailchimp</span>
+              <span class="badge" data-icon="pardot.png">Pardot</span>
+              <span class="badge" data-icon="cordial.png">Cordial</span>
+              <span class="badge" data-icon="marketo.png">Marketo</span>
+              <span class="badge" data-icon="activecampaign.png">ActiveCampaign</span>
+            </div>
+          </div>
+          <div class="tool-group" data-tools="crm">
+            <h3>Customer records (CRM)</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="salesforce.svg">Salesforce</span>
+              <span class="badge" data-icon="hubspot.png">HubSpot</span>
+              <span class="badge" data-icon="pipedrive.png">Pipedrive</span>
+              <span class="badge" data-icon="gohighlevel.png">GoHighLevel</span>
+            </div>
+          </div>
+          </div>
+        </details>
+        <details class="tool-section" open>
+          <summary>Data & reporting</summary>
+          <div class="tool-groups">
+          <div class="tool-group" data-tools="connect">
+            <h3>Connecting and loading data</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="fivetran.png">Fivetran</span>
+              <span class="badge" data-icon="informatica.png">Informatica Cloud</span>
+              <span class="badge" data-icon="fastapi-icon.svg">FastAPI</span>
+              <span class="badge" data-icon="code.svg">Custom API connectors</span>
+            </div>
+          </div>
+          <div class="tool-group" data-tools="store">
+            <h3>Data warehouses</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="bigquery.svg">BigQuery</span>
+              <span class="badge" data-icon="snowflake.svg">Snowflake</span>
+            </div>
+          </div>
+          <div class="tool-group" data-tools="sql">
+            <h3>Querying and preparing data</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="sql.svg">SQL</span>
+              <span class="badge" data-icon="python.svg">Python</span>
+              <span class="badge" data-icon="pandas-icon.svg">pandas</span>
+            </div>
+          </div>
+          <div class="tool-group" data-tools="chart">
+            <h3>Dashboards and reporting</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="tableau.svg">Tableau</span>
+              <span class="badge" data-icon="studio.svg">Looker Studio</span>
+              <span class="badge" data-icon="domo.png">Domo</span>
+              <span class="badge" data-icon="streamlit.svg">Streamlit</span>
+              <span class="badge" data-icon="sheets.png">Google Sheets</span>
+            </div>
+          </div>
+          </div>
+        </details>
+        <details class="tool-section" open>
+          <summary>Notifications & automation</summary>
+          <div class="tool-groups">
+          <div class="tool-group" data-tools="notify">
+            <h3>Notifications and delivery</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="slack.svg">Slack</span>
+              <span class="badge" data-icon="microsoft-teams.svg">Microsoft Teams</span>
+              <span class="badge" data-icon="sendgrid-icon.svg">SendGrid</span>
+              <span class="badge" data-icon="mailgun-icon.svg">Mailgun</span>
+            </div>
+          </div>
+          <div class="tool-group" data-tools="auto">
+            <h3>Workflow automation</h3>
+            <div class="tool-badges">
+              <span class="badge" data-icon="script.png">Google Apps Script</span>
+              <span class="badge" data-icon="trigger.png">Trigger.dev</span>
+              <span class="badge" data-icon="cloud.svg">Google Cloud Scheduler</span>
+            </div>
+          </div>
+          </div>
+        </details>
+        <details class="tool-section" open>
+          <summary>Databases & development</summary>
+          <div class="tool-groups">
+          <div class="tool-group">
+            <h3>Databases and backends</h3>
+            <div class="tool-badges">
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">MySQL</span>
+              <span class="badge">Supabase</span>
+              <span class="badge">SQLite</span>
+              <span class="badge">Azure SQL</span>
+              <span class="badge">Convex</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h3>Other data sources</h3>
+            <div class="tool-badges">
+              <span class="badge">Quickbase</span>
+              <span class="badge">DonorSearch</span>
+              <span class="badge">Google Play</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h3>Hosting and deployment</h3>
+            <div class="tool-badges">
+              <span class="badge">Docker</span>
+              <span class="badge">Google Cloud Run</span>
+              <span class="badge">GitHub Pages</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h3>AI and developer tools</h3>
+            <div class="tool-badges">
+              <span class="badge">Claude Code</span>
+              <span class="badge">Codex</span>
+              <span class="badge">Cursor</span>
+              <span class="badge">Gemini</span>
+              <span class="badge">OpenAI API</span>
+            </div>
+          </div>
+          </div>
+        </details>
+        <details class="tool-section" open>
+          <summary>Creative work</summary>
+          <div class="tool-groups">
+          <div class="tool-group">
+            <h3>Creative work</h3>
+            <div class="tool-badges">
+              <span class="badge">Figma</span>
+              <span class="badge">Photoshop</span>
+              <span class="badge">Final Cut Pro</span>
+              <span class="badge">Photography</span>
+            </div>
+          </div>
+          </div>
+        </details>
+        <details>
+          <summary>Teams I’ve worked with</summary>
+        <div class="clients">
             <img src="assets/logos/capacity.png" alt="Capacity" class="logo-item" width="700" height="500"/>
             <img src="assets/logos/dg.png" alt="DigitalGenius" class="logo-item" width="700" height="500"/>
             <img src="assets/logos/ig-psych.png" alt="IG Psychology" class="logo-item" width="700" height="500"/>
@@ -59,94 +292,21 @@
             <img src="assets/logos/otus.png" alt="Otus" class="logo-item" width="700" height="500"/>
             <img src="assets/logos/pnc.png" alt="PNC Bank" class="logo-item" width="700" height="500"/>
             <img src="assets/logos/powerschool.png" alt="PowerSchool" class="logo-item" width="700" height="500"/>
-          </div>
         </div>
+        </details>
       </section>
 
-      <section class="services">
-        <div class="section-heading">
-          <h2>What I do</h2>
-          <p>Clear analysis, practical automation, and data systems that people can actually own.</p>
-        </div>
-        <div class="services-grid">
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 39V9m0 30h34M13 31l8-8 7 5 11-16"/>
-                <path d="m35 12 4 0 0 4"/>
-              </svg>
-            </div>
-            <h4>Analysis and visualization</h4>
-            <p>Dashboards and readouts that explain what’s happening and what to do next.</p>
-          </article>
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="24" cy="24" r="7"/><path d="M24 5v7m0 24v7M5 24h7m24 0h7M10.5 10.5l5 5m17 17 5 5m0-27-5 5m-17 17-5 5"/>
-              </svg>
-            </div>
-            <h4>Custom automation</h4>
-            <p>Lightweight, maintainable flows for scheduled reporting and repetitive work.</p>
-          </article>
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="13" cy="13" r="5"/><circle cx="35" cy="13" r="5"/><circle cx="24" cy="35" r="5"/><path d="m17 16 5 14m9-14-5 14M18 13h12"/>
-              </svg>
-            </div>
-            <h4>Tools and integrations</h4>
-            <p>Connected CRM, product, and marketing data shaped into a warehouse-first model.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="toolbox">
-        <div class="section-heading">
-          <h2>Toolbox</h2>
-          <p>The tools change. The goal stays the same: ownable systems and clear decisions.</p>
-        </div>
-        <div class="tool-groups">
-          <div class="tool-group">
-            <h4>Data and warehousing</h4>
-            <div class="tool-badges"><span class="badge">BigQuery</span><span class="badge">Snowflake</span><span class="badge">PostgreSQL</span><span class="badge">MySQL</span></div>
-          </div>
-          <div class="tool-group">
-            <h4>Languages</h4>
-            <div class="tool-badges"><span class="badge">SQL</span><span class="badge">Python</span><span class="badge">JavaScript</span><span class="badge">Google Apps Script</span></div>
-          </div>
-          <div class="tool-group">
-            <h4>Analytics and BI</h4>
-            <div class="tool-badges"><span class="badge">Tableau</span><span class="badge">Looker Studio</span><span class="badge">GA4</span><span class="badge">DOMO</span></div>
-          </div>
-          <div class="tool-group">
-            <h4>CRM and marketing</h4>
-            <div class="tool-badges"><span class="badge">Salesforce</span><span class="badge">HubSpot</span><span class="badge">Marketo</span><span class="badge">Customer.io</span></div>
-          </div>
-          <div class="tool-group">
-            <h4>AI and coding</h4>
-            <div class="tool-badges"><span class="badge">Claude Code</span><span class="badge">Codex</span><span class="badge">Cursor</span><span class="badge">Gemini</span></div>
-          </div>
-          <div class="tool-group">
-            <h4>Creative work</h4>
-            <div class="tool-badges"><span class="badge">Figma</span><span class="badge">Photoshop</span><span class="badge">Final Cut Pro</span><span class="badge">Photography</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cta-section" id="contact" aria-label="Work with Gabe">
-        <div class="cta-card">
-          <h3>Let’s make something clearer.</h3>
-          <p>If you need help with data pipelines, dashboards, or marketing automation, I’m available for consulting.</p>
-          <div class="cta-actions">
-            <a class="btn-primary" href="mailto:gmfennema@gmail.com">Get in touch</a>
-            <a class="btn-secondary" href="projects.html">See my work</a>
-          </div>
-        </div>
+      <section id="contact">
+        <img src="assets/sketch-signpost.svg" alt="" width="100" height="100"/>
+        <h2>Drop me a line.</h2>
+        <p>Tell me what’s broken, what you’re doing by hand, or what you wish your reports could tell you.</p>
+        <a class="trail-button" href="mailto:gmfennema@gmail.com">gmfennema@gmail.com ↗</a>
       </section>
     </main>
 
     <footer><p>© <span data-year></span> Gabe Fennema</p></footer>
   </div>
   <script src="site.js?v=6e31b757" defer></script>
+  <script src="assets/data-flow.js" defer></script>
 </body>
 </html>
